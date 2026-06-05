@@ -1,0 +1,16 @@
+Azure Support Engineer
+
+Requirements:
+
+Microsoft Azure
+Azure Active Directory
+Windows Server
+SQL
+Troubleshooting
+ServiceNow
+
+Responsibilities:
+
+Monitor cloud infrastructure
+Resolve incidents
+Support Azure services

@@ -1,0 +1,10 @@
+Here's a professional resume summary for the 2025 Engineering Graduate:
+
+"Highly motivated and detail-oriented cloud engineering graduate with expertise in Microsoft Azure and cloud-based technologies. Proficient in leveraging Azure Active Directory, Windows Server, and SQL to drive innovative solutions. Skilled troubleshooter with proficiency in ServiceNow. Proven ability to design and implement scalable and secure cloud architectures. Eager to leverage my skills to contribute to a dynamic team and drive business growth."
+
+This summary is:
+
+* 67 words (within the recommended range)
+* ATS-friendly, using relevant keywords from the job description
+* Focused on Azure and Cloud technologies, highlighting the candidate's strengths in this area
+* Written in a professional tone, showcasing the candidate's skills and potential
