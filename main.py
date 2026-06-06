@@ -1,5 +1,9 @@
-from agents.master_pipeline import (
-    discover_jobs
+from agents.manual_jobs_loader import (
+    load_manual_jobs
 )
 
-discover_jobs()
+jobs = load_manual_jobs()
+
+for job in jobs:
+
+    print(job)
