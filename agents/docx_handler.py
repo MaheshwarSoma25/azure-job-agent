@@ -2,10 +2,14 @@ import shutil
 
 def copy_template(
     company,
-    job_title
+    job_title,
+    template_type
 ):
 
-    source = "resumes/master_resume_azure.docx"
+    if template_type == "azure":
+        source = "resumes/master_resume_azure.docx"
+    else:
+        source = "resumes/master_resume.docx"
 
     filename = (
         f"{company}_{job_title}"

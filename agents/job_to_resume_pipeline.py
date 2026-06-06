@@ -13,9 +13,25 @@ def process_job(company, job_title, job_description):
         skills
     )
 
+    title = job_title.lower()
+
+    if any(
+        word in title
+        for word in [
+            "azure",
+            "cloud",
+            "data engineer",
+            "databricks"
+        ]
+    ):
+        template_type = "azure"
+    else:
+        template_type = "general"
+
     resume_path = copy_template(
         company,
-        job_title
+        job_title,
+        template_type
     )
 
     update_resume(

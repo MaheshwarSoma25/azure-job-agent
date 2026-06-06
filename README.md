@@ -1,0 +1,1 @@
+AI-Powered Fresher IT Job Application Assistant

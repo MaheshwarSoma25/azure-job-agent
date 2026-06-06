@@ -1,4 +1,4 @@
-from config import AZURE_KEYWORDS
+from config import JOB_KEYWORDS
 
 def is_relevant_job(job_title):
 
@@ -6,5 +6,5 @@ def is_relevant_job(job_title):
 
     return any(
         keyword in title
-        for keyword in AZURE_KEYWORDS
+        for keyword in JOB_KEYWORDS
     )

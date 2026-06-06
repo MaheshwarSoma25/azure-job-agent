@@ -1,20 +1,19 @@
-AZURE_KEYWORDS = [
+JOB_KEYWORDS = [
     "azure",
     "cloud",
-    "azure support",
-    "cloud support",
-    "azure administrator",
-    "azure engineer",
-    "cloud engineer",
-    "cloud operations",
+    "support",
+    "application support",
+    "technical support",
+    "software engineer",
+    "associate software engineer",
+    "graduate engineer",
+    "graduate engineer trainee",
     "data engineer",
-    "azure sql",
-    "azure data factory",
-    "databricks",
-    "pyspark",
-    "adls",
-    "etl",
-    "synapse"
+    "operations engineer",
+    "system administrator",
+    "devops",
+    "python",
+    "sql"
 ]
 
 AZURE_PROJECTS = True
