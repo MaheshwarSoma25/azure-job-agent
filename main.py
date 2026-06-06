@@ -1,9 +1,15 @@
-from agents.manual_jobs_loader import (
-    load_manual_jobs
+from agents.job_to_resume_pipeline import (
+    process_job
 )
 
-jobs = load_manual_jobs()
+with open(
+    "data/sample_jd.txt",
+    "r",
+    encoding="utf-8"
+) as f:
 
-for job in jobs:
+    jd = f.read()
 
-    print(job)
+resume_path = process_job(jd)
+
+print(resume_path)
