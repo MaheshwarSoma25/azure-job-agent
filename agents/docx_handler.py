@@ -17,6 +17,15 @@ def copy_template(
         .replace("/", "_")
     )
 
+    import os
+
+    destination = (
+        f"output/{filename}.docx"
+    )
+
+    if os.path.exists(destination):
+        os.remove(destination)
+
     destination = (
         f"output/{filename}.docx"
     )

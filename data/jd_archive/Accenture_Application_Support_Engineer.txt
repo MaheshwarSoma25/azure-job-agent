@@ -1,0 +1,172 @@
+Microsoft
+Careers
+Locations
+Professions
+Programs
+Life at Microsoft
+Hiring tips
+Join talent network
+Sign in
+Single Position
+View All Jobs
+Research Intern - Azure Research - Systems
+United States, Washington, Redmond
+Apply now
+Add to cart
+Find out how well you match with this job
+Upload your resume
+Job description
+Company and benefits
+Job number
+200002652
+Date posted
+Nov 19, 2025
+Work site
+3 days / week in-office
+Travel
+Less than 25%
+Profession
+Research, Applied, & Data Sciences
+Discipline
+Applied Sciences
+Role type
+Individual Contributor
+Employment type
+Internship
+Overview
+
+
+Research Internships at Microsoft provide a dynamic environment for research careers with a network of world-class research labs led by globally-recognized scientists and engineers, who pursue innovation in a range of scientific and technical disciplines to help solve complex challenges in diverse fields, including computing, healthcare, economics, and the environment.
+
+
+
+Azure Research – Systems is a research group that brings forward-looking systems research directly into the core of Azure. The group originated from the Systems Research Group at Microsoft Research for a closer integration with Azure.
+
+Our group’s research is focused on designing and building next-generation cloud and AI systems, and to bring about non-linear improvements on the cost efficiency, reliability, and usability of Microsoft’s online services and datacenters. We work closely with the company’s product groups to (1) propose and lead joint projects that improve efficiency (broadly construed), and (2) do research on potential future efficiency improvements. Over the last several years, technology arising from our research has had a major impact in the operation of Azure and of our datacenters and has led to publications in top systems conferences such as ISCA, ASPLOS, OSDI, SOSP, Eurosys, SoCC, NSDI, MICRO, and USENIX ATC.
+
+Current projects for which we are seeking PhD Research Interns include, but are not limited to, memory disaggregation and oversubscription, efficient graphics processing units (GPU)/large language model (LLM) deployments, power efficiency and sustainability from the node to the datacenter levels, artificial intelligence for IT operations (AIOps) and serverless computing.
+
+You will have access to real problems for which the solutions have significant impact; code, datasets and workloads from large deployments of real systems; and the possibility to prototype, evaluate and deploy solutions. Research Interns are expected to clearly document and communicate their ideas and given suitable results, contribute to research publications. Research Interns are also encouraged to show initiative throughout the internship and suggest further directions for research.
+
+We strongly believe in building and fostering a diverse and inclusive work environment. We practice open communication and respectful dialogue. We support multiple social and career building opportunities in our Research Internship program.
+
+#research
+
+
+
+Responsibilities
+
+
+Research Interns put inquiry and theory into practice. Alongside fellow doctoral candidates and some of the world’s best researchers, Research Interns learn, collaborate, and network for life. Research Interns not only advance their own careers, but they also contribute to exciting research and development strides. During the 12-week internship, Research Interns are paired with mentors and expected to collaborate with other Research Interns and researchers, present findings, and contribute to the vibrant life of the community. Research internships are available in all areas of research, and are offered year-round, though they typically begin in the summer.
+
+Additional Responsibilities
+
+Research Interns are also expected to:
+
+Engage early with their mentors to clearly formulate a plan of work for the 12 weeks of the Research Internship.
+Clearly and frequently document and communicate their progress, making adjustments to the plan as the project evolves.
+Participate in relevant meetings, and in relevant activities with other Research Interns.
+Show initiative throughout the Research Internship.
+
+
+Qualifications
+
+Required Qualifications
+(i) Currently enrolled in a master’s, or PhD program in Computer Science or related STEM field,
+
+OR
+
+(ii) Currently enrolled in a bachelor’s program in Computer Science or related STEM field and have at least 1 year of experience in conducting research, evidenced by a peer-reviewed publication (as a co-author).
+Other Requirements
+Research Interns are expected to be physically located in their manager’s Microsoft worksite location for the duration of their internship.
+In addition to the qualifications below, you’ll need to submit a minimum of two reference letters for this position as well as a cover letter and any relevant work or research samples. After you submit your application, a request for letters may be sent to your list of references on your behalf. Note that reference letters cannot be requested until after you have submitted your application, and furthermore, that they might not be automatically requested for all candidates. You may wish to alert your letter writers in advance, so they will be ready to submit your letter. 
+Preferred Qualifications
+Demonstrated ability to develop original research agendas.
+Ablilty to collaborate effectively with other researchers and product development teams.
+Interpersonal skills, cross-group, and cross-culture collaboration.
+Ability to think unconventionally to derive creative and innovative solutions.
+
+Applied Sciences IC2 - The base pay range for this internship is USD $5,610 - $11,010 per month.
+
+There is a different range applicable to specific work locations, within the San Francisco Bay area and New York City metropolitan area, and the base pay range for this role in those locations is USD $7,270 - $12,030 per month.
+
+Applied Sciences IC3 - The base pay range for this internship is USD $6,710 - $13,270 per month.
+
+Certain roles may be eligible for benefits and other compensation. Find additional benefits and pay information here: https://careers.microsoft.com/us/en/us-intern-pay
+
+Benefits/perks listed below may vary depending on the nature of your employment with Microsoft and the country where you work.
+
+
+
+
+This position will be open for a minimum of 5 days, with applications accepted on an ongoing basis until the position is filled.
+
+
+
+
+
+
+Microsoft is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to age, ancestry, citizenship, color, family or medical care leave, gender identity or expression, genetic information, immigration status, marital status, medical condition, national origin, physical or mental disability, political affiliation, protected veteran or military status, race, ethnicity, religion, sex (including pregnancy), sexual orientation, or any other characteristic protected by applicable local laws, regulations and ordinances. If you need assistance with religious accommodations and/or a reasonable accommodation due to a disability during the application process, read more about requesting accommodations.
+
+Insights from previous hires
+Top skills
+Analytics
+Architecture
+Administration
+Change Management
+Adoption
+Business Development
+Business
+Automation
+Active Directory
+Solution Architecture
+Previously worked as
+1. Senior Solution Architect
+2. Senior Solution Engineer
+3. Cloud Solution Architect
+4. Digital Specialist
+5. Senior Manager
+Similar jobs
+Research Intern - Azure Storage
+United States, Washington, Redmond + 1 more
+Posted 4 months ago
+Research Intern - Diagnostic Imaging AI, Imaging Computing, Reconstruction and Inverse Problem
+United States, Washington, Redmond
+Posted 6 months ago
+Research Intern - Systems for Reliable and Scalable AI Agents
+United States, Washington, Redmond
+Posted 7 months ago
+Research Intern - Reliability of Cloud and AI Systems
+United States, Washington, Redmond
+Posted 7 months ago
+Research Intern - AI Systems and Tools
+United States, Washington, Redmond
+Posted 4 months ago
+Research Intern - AI Systems & Architecture
+United States, California, Mountain View + 1 more
+Posted 6 months ago
+Research Intern - Gray Systems Lab (GSL)
+United States, Washington, Redmond + 2 more
+Posted 7 months ago
+Research Intern - Microsoft Teams (PhD)
+United States, Washington, Redmond
+Posted 6 months ago
+Research Intern - Quantum Error Correction
+United States, Washington, Redmond + 1 more
+Posted 6 months ago
+Research Intern - Applied Power Systems Analysis
+United States, Washington, Redmond
+Posted 2 months ago
+English | FR - Canada
+Support
+Accessibility
+Microsoft Data Privacy Notice
+Transparency FAQ
+Legal policies
+Contractor roles
+Your Privacy Choices
+Consumer Health Privacy
+Privacy
+Trademarks
+Terms of use
+© Microsoft 2026

@@ -9,6 +9,19 @@ def process_job_url(
 
     jd = extract_jd(url)
 
+    filename = (
+        f"{company}_{job_title}"
+        .replace(" ", "_")
+        .replace("/", "_")
+    )
+
+    with open(
+        f"data/jd_archive/{filename}.txt",
+        "w",
+        encoding="utf-8"
+    ) as f:
+        f.write(jd)
+
     return process_job(
         company,
         job_title,
