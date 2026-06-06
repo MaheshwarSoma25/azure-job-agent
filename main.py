@@ -1,18 +1,10 @@
-from agents.job_finder import find_jobs
-from agents.job_filter import is_relevant_job
+from agents.job_storage import save_found_job
 
-jobs = find_jobs()
+save_found_job(
+    "Microsoft",
+    "Azure Support Engineer",
+    "Microsoft Careers",
+    "https://careers.microsoft.com"
+)
 
-count = 0
-
-for job in jobs:
-
-    if is_relevant_job(job["title"]):
-
-        count += 1
-
-        print()
-        print(job["title"])
-
-print()
-print(f"Relevant jobs found: {count}")
+print("Job saved")
