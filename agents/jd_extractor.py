@@ -1,35 +1,22 @@
-import requests
-from bs4 import BeautifulSoup
+from playwright.sync_api import sync_playwright
 
 def extract_jd(url):
 
-    headers = {
-        "User-Agent": "Mozilla/5.0"
-    }
+    with sync_playwright() as p:
 
-    try:
-        response = requests.get(
+        browser = p.chromium.launch(
+            headless=True
+        )
+
+        page = browser.new_page()
+
+        page.goto(
             url,
-            headers=headers,
-            timeout=15
+            wait_until="networkidle"
         )
 
-        soup = BeautifulSoup(
-            response.text,
-            "html.parser"
-        )
+        text = page.locator("body").inner_text()
 
-        for tag in soup(
-            ["script", "style", "noscript"]
-        ):
-            tag.decompose()
+        browser.close()
 
-        text = soup.get_text(
-            separator=" ",
-            strip=True
-        )
-
-        return text[:10000]
-
-    except Exception as e:
-        return str(e)
+        return text

@@ -1,15 +1,9 @@
-from agents.job_to_resume_pipeline import (
-    process_job
+from agents.url_job_pipeline import process_job_url
+
+resume = process_job_url(
+    "Microsoft",
+    "Research Intern - Azure Research - Systems",
+    "https://apply.careers.microsoft.com/careers/job/1970393556622018"
 )
 
-with open(
-    "data/sample_jd.txt",
-    "r",
-    encoding="utf-8"
-) as f:
-
-    jd = f.read()
-
-resume_path = process_job(jd)
-
-print(resume_path)
+print(resume)

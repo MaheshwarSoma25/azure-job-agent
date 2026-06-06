@@ -3,7 +3,7 @@ from agents.resume_tailor import generate_summary
 from agents.docx_handler import copy_template
 from agents.resume_editor import update_resume
 
-def process_job(job_description):
+def process_job(company, job_title, job_description):
 
     skills = extract_skills(
         job_description
@@ -13,7 +13,10 @@ def process_job(job_description):
         skills
     )
 
-    resume_path = copy_template()
+    resume_path = copy_template(
+        company,
+        job_title
+    )
 
     update_resume(
         resume_path,
