@@ -1,0 +1,13 @@
+✔ Job Discovery
+✔ Duplicate Detection
+✔ Job Storage
+✔ Azure Filtering
+✔ Match Scoring
+✔ Resume Generation
+✔ Resume Tailoring
+
+Next:
+[ ] Real Job Sources
+[ ] Real JD Extraction
+[ ] Auto Resume Generation Per Job
+[ ] Daily Automation

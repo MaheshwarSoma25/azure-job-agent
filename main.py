@@ -1,17 +1,5 @@
-from agents.job_discovery_pipeline import (
-    process_found_job
+from agents.master_pipeline import (
+    discover_jobs
 )
 
-process_found_job(
-    "Microsoft",
-    "Azure Support Engineer",
-    "Microsoft Careers",
-    "https://careers.microsoft.com"
-)
-
-process_found_job(
-    "Accenture",
-    "Cloud Support Engineer",
-    "Accenture Careers",
-    "https://www.accenture.com"
-)
+discover_jobs()
