@@ -8,11 +8,10 @@ def update_resume(
 
     doc = Document(resume_path)
 
-    # Summary
+    # Update summary only
     doc.paragraphs[3].text = new_summary
 
-    # Skills
-    doc.paragraphs[5].text = new_skills
+    # Leave skills unchanged for now
 
     doc.save(resume_path)
 

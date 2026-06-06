@@ -1,27 +1,18 @@
-from agents.skill_extractor import extract_skills
-from agents.resume_tailor import generate_summary
-from agents.docx_handler import copy_template
-from agents.resume_editor import update_resume
+from agents.job_finder import find_jobs
+from agents.job_filter import is_relevant_job
 
-with open(
-    "data/sample_jd.txt",
-    "r",
-    encoding="utf-8"
-) as f:
+jobs = find_jobs()
 
-    jd = f.read()
+count = 0
 
-skills = extract_skills(jd)
+for job in jobs:
 
-summary = generate_summary(skills)
+    if is_relevant_job(job["title"]):
 
-resume_path = copy_template()
+        count += 1
 
-update_resume(
-    resume_path,
-    summary,
-    skills
-)
+        print()
+        print(job["title"])
 
-print("Tailored resume created")
-print(resume_path)
+print()
+print(f"Relevant jobs found: {count}")

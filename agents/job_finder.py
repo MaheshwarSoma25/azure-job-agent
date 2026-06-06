@@ -1,42 +1,19 @@
-import feedparser
-
-SEARCH_TERMS = [
-    "azure support engineer",
-    "cloud support engineer",
-    "azure administrator",
-    "cloud engineer",
-    "azure cloud engineer",
-    "azure operations engineer",
-    "technical support azure",
-    "l1 support azure"
-]
-
-KEYWORDS = [
-    "azure",
-    "cloud",
-    "support",
-    "infrastructure",
-    "devops",
-    "technical support"
-]
-
-
 def find_jobs():
 
     return [
         {
             "company": "Microsoft",
             "title": "Azure Support Engineer",
-            "link": "test"
+            "link": "https://careers.microsoft.com"
         },
         {
             "company": "Accenture",
             "title": "Cloud Support Engineer",
-            "link": "test"
+            "link": "https://www.accenture.com"
         },
         {
-            "company": "Infosys",
-            "title": "Python Developer",
-            "link": "test"
+            "company": "TCS",
+            "title": "Azure Administrator",
+            "link": "https://www.tcs.com"
         }
     ]
