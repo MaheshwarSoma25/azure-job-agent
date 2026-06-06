@@ -37,7 +37,7 @@ def process_job(company, job_title, job_description):
     update_resume(
         resume_path,
         summary,
-        ""
+        skills
     )
 
     return resume_path
